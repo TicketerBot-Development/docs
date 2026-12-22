@@ -68,7 +68,8 @@
             "group": "Product",
             "pages": [
               "ticketer-pro",
-              "ticketer-cloud"
+              "ticketer-cloud",
+              "community-tickets"
             ]
           }
         ]
