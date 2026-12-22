@@ -1,0 +1,93 @@
+---
+title: "Community Tickets"
+---
+
+Community Tickets turn a Discord forum into public support. Every new post gets a status and buttons from Ticketer, so anyone can help and everyone sees which questions are still open.
+
+They are free on every server and stay off until you turn them on.
+
+<Info>
+  To use Community Tickets you need:
+
+  1. A Discord server that can have forum channels. It does not have to be a Community server, but Discord does not offer forums to every other server yet. If you cannot create one, turn on **Community** in the server settings.
+  2. The **Manage Server** permission on that server
+</Info>
+
+## Ticket or community post?
+
+- **Community post**: a question that helps others too, such as "How do I change my username?"
+- **Ticket**: anything personal, such as payments, bans or reports
+
+If a public question turns out to be personal, the author can move to a private ticket with one click. The post then closes, so nobody keeps writing there. The author and your team can open it again.
+
+## Step 1: Connect a forum
+
+Run `/community setup` in Discord. Ticketer creates a forum and starts looking after it.
+
+To use a forum you already have, pick it in the `forum` option. You can also turn forums on in the dashboard under **Settings** → **Community Tickets**.
+
+<Note>
+  Ticketer needs the permissions **View Channel**, **Manage Channels**, **Manage Threads**, **Send Messages in Threads** and **Read Message History** in the forum. The dashboard tells you which ones are missing when you save.
+</Note>
+
+## Step 2: Choose your team
+
+Open **Settings** → **Community Tickets** in the dashboard and pick your **Helper roles**. They can claim, solve and close any post.
+
+Pick a **Panel for private tickets** if authors should be able to continue in a private ticket. Only panels that create channels work here.
+
+## Step 3: Try it out
+
+Create a post in the forum. Ticketer's message with the status and buttons appears below it. Click **Mark as solved** and watch the tag of the post change.
+
+## Statuses
+
+| Status | What it means |
+| --- | --- |
+| 🟢 Open | The post is waiting for an answer. |
+| 🟣 In progress | Someone from your team claimed the post. |
+| ✅ Solved | The question is answered. The post moves to the archive once it is quiet. A new message brings it back. |
+| 🔒 Closed | Nobody can write until the post is opened again. |
+
+Ticketer adds these statuses as tags to your forum, so members can filter by them. Your own tags stay as they are.
+
+## Who can do what?
+
+| Action | Author | Your team |
+| --- | --- | --- |
+| Mark as solved | Yes | Yes |
+| Close | Yes | Yes |
+| Reopen | Yes, unless your team closed it | Yes |
+| Claim | No | Yes |
+| Request staff | Yes, once | No |
+| Private ticket | Yes | No |
+
+Your team includes everyone with a helper role, everyone with **Manage Server**, and roles with the matching ticket permission in the **Permissions** settings.
+
+**Request staff** pings your helper roles. It only appears when you picked at least one. **Private ticket** only appears when you picked a panel.
+
+## Automatic clean-up
+
+- **Solved posts** move to the archive after 24 hours without a message.
+- **Quiet posts** get a question after 48 hours: does the author still need help? If nobody answers within another 48 hours, Ticketer closes the post.
+
+You can change these times or turn the follow-up off in the dashboard.
+
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| `/community setup` | Connects a forum, or creates one |
+| `/community solve` | Marks the post as solved |
+| `/community claim` | Claims the post |
+| `/community close` | Closes the post |
+| `/community reopen` | Opens the post again |
+
+Use every command except `setup` inside a post. They follow the same rules as the buttons.
+
+## Good to know
+
+- Ticketer looks after new posts. Older posts stay as they are.
+- Community posts do not count towards the ticket limit of a member. They do not create transcripts or logs.
+- Ticketer stores the status of a post, not what members write in it.
+- If you lock a post in Discord yourself, Ticketer marks it as closed.
